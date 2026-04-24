@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mediconnect｜全人健康照護入口</title>
+  <style>
+    :root {
+      --pink:#E6A6B2; --pink-soft:#F8EEF1;
+      --primary:#6F8F8D; --primary-soft:#EAF4F3;
+      --bg:#FFFDF9; --border:#E9E3E1;
+      --text:#3A3A3A; --sub:#6A757D;
+      --shadow:0 12px 28px rgba(111,143,141,.08);
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:"Noto Sans TC","PingFang TC",sans-serif;background:linear-gradient(180deg,#fff 0%,#fffaf7 100%);color:var(--text)}
+    .wrap{max-width:920px;margin:0 auto;padding:28px 20px}
+    .card{background:#fff;border:1px solid var(--border);border-radius:28px;padding:26px;box-shadow:var(--shadow)}
+    .hero{background:linear-gradient(135deg,#F8EEF1 0%,#F1F8F7 100%)}
+    .brand{font-size:14px;font-weight:700;color:var(--primary);margin-bottom:10px}
+    .subbrand{font-size:13px;color:var(--sub);margin-bottom:14px}
+    h1{margin:0 0 10px;font-size:clamp(30px,5vw,46px);line-height:1.25;color:var(--primary)}
+    .lead{font-size:16px;color:var(--sub);margin-bottom:16px}
+    .tags{display:flex;flex-wrap:wrap;gap:8px}
+    .tag{padding:8px 12px;border-radius:999px;background:#fff;border:1px solid var(--border);font-size:13px;color:var(--primary)}
+    .btns{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+    .btn{flex:1;min-height:50px;border-radius:999px;display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700}
+    .primary{background:var(--primary);color:#fff}
+    .ghost{background:#fff;border:1px solid var(--border);color:var(--primary)}
+    .section{margin-top:20px}
+    .title{font-size:18px;font-weight:700;color:var(--primary);margin-bottom:10px}
+    .box{background:#fff;border:1px solid var(--border);border-radius:18px;padding:18px}
+    .list{display:grid;gap:10px}
+    .item{display:flex;gap:10px}
+    .dot{width:8px;height:8px;border-radius:50%;background:var(--primary);margin-top:8px}
+    .grid{display:grid;gap:12px}
+    .grid-2{grid-template-columns:1fr}
+    .pill{background:var(--pink-soft);color:var(--primary);padding:6px 10px;border-radius:999px;font-size:12px;font-weight:700}
+    .cta{margin-top:24px;text-align:center;background:linear-gradient(135deg,#F3FAF9 0%,#FBEFF2 100%);border:1px solid var(--border);border-radius:26px;padding:26px}
+    .cta h2{margin:0 0 8px;color:var(--primary)}
+    .cta p{margin:0 0 16px;color:var(--sub)}
+    @media (min-width:720px){.grid-2{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <!-- HERO -->
+    <div class="card hero">
+      <div class="brand">Mediconnect｜全人整合健康照護</div>
+      <div class="subbrand">點點兒醫師團隊｜線上即時諮詢與親子照護延伸服務</div>
+      <h1>讓健康問題<br>有更安心的判斷方式</h1>
+      <p class="lead">當身體出現狀況，或照顧家人有疑問時，提供一個清楚、專業且可依賴的第一步。</p>
+
+      <div class="tags">
+        <span class="tag">兒童照護</span>
+        <span class="tag">成人健康</span>
+        <span class="tag">家庭顧問</span>
+        <span class="tag">LINE 即時入口</span>
+      </div>
+
+      <div class="btns">
+        <a class="btn primary" href="https://lin.ee/6TNmwaf" target="_blank">加入官方LINE</a>
+        <a class="btn ghost" href="https://www.mediconnect.tw/" target="_blank">了解更多</a>
+      </div>
+    </div>
+
+    <!-- 品牌與定位 -->
+    <div class="section box">
+      <div class="title">關於我們</div>
+      <div class="list">
+        <div class="item"><span class="dot"></span><span><strong>Mediconnect</strong>：整合醫療專業、照護經驗與數位工具，打造家庭健康照護入口</span></div>
+        <div class="item"><span class="dot"></span><span><strong>點點兒醫師團隊</strong>：提供 0–12 歲親子照護與線上即時諮詢，延伸至家庭整體照護需求</span></div>
+      </div>
+    </div>
+
+    <!-- 情境 -->
+    <div class="section box">
+      <div class="title">常見使用情境</div>
+      <div class="grid grid-2">
+        <div class="list">
+          <div class="item"><span class="dot"></span><span>孩子發燒、咳嗽，猶豫是否需要立即就醫</span></div>
+          <div class="item"><span class="dot"></span><span>症狀反覆出現，不確定是否為過敏或感染</span></div>
+        </div>
+        <div class="list">
+          <div class="item"><span class="dot"></span><span>大人身體不適，無法判斷嚴重程度</span></div>
+          <div class="item"><span class="dot"></span><span>照顧家人時，希望有專業方向與建議</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 服務內容 -->
+    <div class="section box" id="services">
+      <div class="title">服務內容</div>
+      <div class="grid grid-2">
+        <div class="list">
+          <div class="item"><span class="dot"></span><span>線上健康諮詢（快速回覆，協助判斷方向）</span></div>
+          <div class="item"><span class="dot"></span><span>親子照護與常見疾病指引</span></div>
+        </div>
+        <div class="list">
+          <div class="item"><span class="dot"></span><span>家庭健康顧問與持續性照護建議</span></div>
+          <div class="item"><span class="dot"></span><span>醫療資源與後續就醫建議銜接</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 優勢 -->
+    <div class="section box">
+      <div class="title">為什麼選擇我們</div>
+      <div class="list">
+        <div class="item"><span class="dot"></span><span>整合醫師與護理師專業團隊</span></div>
+        <div class="item"><span class="dot"></span><span>以家庭情境出發，而非單一症狀回答</span></div>
+        <div class="item"><span class="dot"></span><span>降低自行搜尋資訊的不確定與焦慮</span></div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta" id="join">
+      <h2>建立一個可靠的健康入口</h2>
+      <p>先加入，讓需要的時候不需要從零開始搜尋。</p>
+      <div class="btns" style="justify-content:center">
+        <a class="btn primary" href="https://lin.ee/6TNmwaf" target="_blank">加入 Mediconnect 官方LINE</a>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
